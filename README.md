@@ -10,6 +10,13 @@ This Power BI project tracks deposits against targets, the loan portfolio and br
 4. Compare branches by deposits, transactions and loans.
 5. Let users filter by time, location, branch and product.
 
+
+## ▶ Demo Video
+
+<a href="https://drive.google.com/file/d/1LDilmkqKFndMyLSQtDTTRMTtQNkHaCi2/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/▶-Watch%20Demo%20Video-181717?style=for-the-badge&logo=github&logoColor=white" alt="Watch Demo Video" />
+</a>
+
 ## 3. Tools Used
 | Tool | Use |
 |---|---|
